@@ -1,0 +1,93 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MismaCasaApp.Views.HomePage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#EBEBEB">
+
+    <VerticalStackLayout VerticalOptions="Center"
+                         HorizontalOptions="Fill"
+                         MaximumWidthRequest="420"
+                         Padding="24"
+                         Spacing="20">
+
+        <!-- Cabecera MismaCasa -->
+        <HorizontalStackLayout HorizontalOptions="Center" Spacing="4">
+            <Label Text="Misma"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="#142129" />
+            <Label Text="Casa"
+                   FontSize="32"
+                   FontAttributes="Bold"
+                   TextColor="#7C1DF2" />
+        </HorizontalStackLayout>
+
+        <!-- Tarjeta de bienvenida -->
+        <Border StrokeShape="RoundRectangle 22"
+                StrokeThickness="0"
+                BackgroundColor="White"
+                Padding="28,32">
+            <Border.Shadow>
+                <Shadow Brush="#000000" Offset="0,4" Radius="14" Opacity="0.06" />
+            </Border.Shadow>
+
+            <VerticalStackLayout Spacing="16" HorizontalOptions="Center">
+
+                <!-- Icono check vectorial -->
+                <Border WidthRequest="64"
+                        HeightRequest="64"
+                        StrokeShape="RoundRectangle 32"
+                        StrokeThickness="0"
+                        BackgroundColor="#ECEFF6"
+                        HorizontalOptions="Center">
+                    <Path Data="M 18,33 L 28,43 L 46,23"
+                          Stroke="#7C1DF2"
+                          StrokeThickness="4"
+                          StrokeLineCap="Round"
+                          StrokeLineJoin="Round" />
+                </Border>
+
+                <Label Text="Has entrado a tu cuenta"
+                       FontSize="22"
+                       FontAttributes="Bold"
+                       TextColor="#142129"
+                       HorizontalTextAlignment="Center" />
+
+                <!-- Nombre del usuario -->
+                <Label x:Name="NombreUsuarioLabel"
+                       FontSize="18"
+                       FontAttributes="Bold"
+                       TextColor="#7C1DF2"
+                       HorizontalTextAlignment="Center" />
+
+                <!-- Etiqueta con el tipo de usuario -->
+                <Border StrokeShape="RoundRectangle 12"
+                        Stroke="#7C1DF2"
+                        StrokeThickness="1.2"
+                        BackgroundColor="#F5F3FF"
+                        Padding="16,8"
+                        HorizontalOptions="Center">
+                    <Label x:Name="RolUsuarioLabel"
+                           FontSize="14"
+                           FontAttributes="Bold"
+                           TextColor="#7C1DF2"
+                           HorizontalTextAlignment="Center" />
+                </Border>
+
+                <Button Text="Cerrar sesión"
+                        BackgroundColor="#142129"
+                        TextColor="White"
+                        FontSize="15"
+                        FontAttributes="Bold"
+                        CornerRadius="12"
+                        HeightRequest="46"
+                        WidthRequest="220"
+                        Margin="0,12,0,0"
+                        Clicked="OnCerrarSesionClicked" />
+
+            </VerticalStackLayout>
+        </Border>
+
+    </VerticalStackLayout>
+</ContentPage>

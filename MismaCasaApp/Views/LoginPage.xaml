@@ -1,0 +1,420 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MismaCasaApp.Views.LoginPage"
+             NavigationPage.HasNavigationBar="False"
+             BackgroundColor="#EBEBEB">
+
+    <ScrollView>
+        <VerticalStackLayout VerticalOptions="Center"
+                             HorizontalOptions="Fill"
+                             MaximumWidthRequest="420"
+                             Padding="18,24"
+                             Spacing="16">
+
+            <!-- CABECERA / LOGO -->
+            <VerticalStackLayout Spacing="4" HorizontalOptions="Center">
+                <Grid WidthRequest="96" HeightRequest="42" HorizontalOptions="Center">
+                    <Path Data="M 6,35 L 48,7 L 90,35"
+                          Stroke="#6D38C8"
+                          StrokeThickness="5.5"
+                          StrokeLineCap="Round"
+                          StrokeLineJoin="Round" />
+                    <Grid WidthRequest="15" HeightRequest="15"
+                          RowDefinitions="*,*" ColumnDefinitions="*,*"
+                          RowSpacing="2" ColumnSpacing="2"
+                          HorizontalOptions="Center" VerticalOptions="End" Margin="0,0,0,4">
+                        <BoxView Grid.Row="0" Grid.Column="0" Color="#6D38C8" CornerRadius="1" />
+                        <BoxView Grid.Row="0" Grid.Column="1" Color="#6D38C8" CornerRadius="1" />
+                        <BoxView Grid.Row="1" Grid.Column="0" Color="#6D38C8" CornerRadius="1" />
+                        <BoxView Grid.Row="1" Grid.Column="1" Color="#6D38C8" CornerRadius="1" />
+                    </Grid>
+                </Grid>
+
+                <HorizontalStackLayout HorizontalOptions="Center" Spacing="4">
+                    <Label Text="Misma"
+                           FontSize="36"
+                           FontAttributes="Bold"
+                           TextColor="#142129" />
+                    <Label Text="Casa"
+                           FontSize="36"
+                           FontAttributes="Bold"
+                           TextColor="#7C1DF2" />
+                </HorizontalStackLayout>
+
+                <Label Text="Encuentra piso. Encuentra gente. Vive mejor."
+                       FontSize="13"
+                       FontAttributes="Bold"
+                       TextColor="#1E293B"
+                       HorizontalOptions="Center" />
+            </VerticalStackLayout>
+
+            <!-- TARJETA PRINCIPAL BLANCA -->
+            <Border StrokeShape="RoundRectangle 22"
+                    StrokeThickness="0"
+                    BackgroundColor="White"
+                    Padding="18,16">
+                <Border.Shadow>
+                    <Shadow Brush="#000000" Offset="0,4" Radius="14" Opacity="0.06" />
+                </Border.Shadow>
+
+                <VerticalStackLayout Spacing="12">
+
+                    <!-- PESTAÑAS INICIAR SESIÓN / REGISTRARSE -->
+                    <Grid ColumnDefinitions="*,*" HeightRequest="38">
+                        <VerticalStackLayout Grid.Column="0" Spacing="6">
+                            <VerticalStackLayout.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnTabLoginTapped" />
+                            </VerticalStackLayout.GestureRecognizers>
+                            <Label x:Name="TabLoginLabel"
+                                   Text="Iniciar sesión"
+                                   FontSize="14.5"
+                                   FontAttributes="Bold"
+                                   TextColor="#7C1DF2"
+                                   HorizontalOptions="Center" />
+                            <BoxView x:Name="TabLoginIndicator"
+                                     HeightRequest="2.5"
+                                     CornerRadius="2"
+                                     Color="#8B5CF6"
+                                     Margin="8,0" />
+                        </VerticalStackLayout>
+
+                        <VerticalStackLayout Grid.Column="1" Spacing="6">
+                            <VerticalStackLayout.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnTabRegistroTapped" />
+                            </VerticalStackLayout.GestureRecognizers>
+                            <Label x:Name="TabRegistroLabel"
+                                   Text="Registrarse"
+                                   FontSize="14.5"
+                                   FontAttributes="Bold"
+                                   TextColor="#6B7280"
+                                   HorizontalOptions="Center" />
+                            <BoxView x:Name="TabRegistroIndicator"
+                                     HeightRequest="2.5"
+                                     CornerRadius="2"
+                                     Color="#8B5CF6"
+                                     IsVisible="False"
+                                     Margin="8,0" />
+                        </VerticalStackLayout>
+                    </Grid>
+
+                    <!-- CAMPO NOMBRE (SOLO EN REGISTRARSE) -->
+                    <Border x:Name="NombreContainer"
+                            IsVisible="False"
+                            StrokeShape="RoundRectangle 12"
+                            Stroke="#E2E5E9"
+                            BackgroundColor="#F8F9FA"
+                            HeightRequest="48"
+                            Padding="12,0">
+                        <Grid ColumnDefinitions="24,*" ColumnSpacing="10" VerticalOptions="Center">
+                            <!-- Icono usuario lineal -->
+                            <Path Grid.Column="0"
+                                  Data="M12,12 C14.21,12 16,10.21 16,8 C16,5.79 14.21,4 12,4 C9.79,4 8,5.79 8,8 C8,10.21 9.79,12 12,12 Z M12,14 C9.33,14 4,15.34 4,18 L4,20 L20,20 L20,18 C20,15.34 14.67,14 12,14 Z"
+                                  Stroke="#6B7280"
+                                  StrokeThickness="1.6"
+                                  Aspect="Uniform"
+                                  WidthRequest="18"
+                                  HeightRequest="18"
+                                  VerticalOptions="Center" />
+                            <Entry Grid.Column="1"
+                                   x:Name="NombreEntry"
+                                   Placeholder="Nombre"
+                                   PlaceholderColor="#6B7280"
+                                   TextColor="#111827"
+                                   FontSize="14"
+                                   VerticalOptions="Center"
+                                   BackgroundColor="Transparent" />
+                        </Grid>
+                    </Border>
+
+                    <!-- CAMPO EMAIL -->
+                    <Border StrokeShape="RoundRectangle 12"
+                            Stroke="#E2E5E9"
+                            BackgroundColor="#F8F9FA"
+                            HeightRequest="48"
+                            Padding="12,0">
+                        <Grid ColumnDefinitions="24,*" ColumnSpacing="10" VerticalOptions="Center">
+                            <!-- Icono sobre lineal -->
+                            <Path Grid.Column="0"
+                                  Data="M4,6 L20,6 C20.55,6 21,6.45 21,7 L21,17 C21,17.55 20.55,18 20,18 L4,18 C3.45,18 3,17.55 3,17 L3,7 C3,6.45 3.45,6 4,6 Z M3.5,7 L12,13 L20.5,7"
+                                  Stroke="#6B7280"
+                                  StrokeThickness="1.6"
+                                  StrokeLineJoin="Round"
+                                  Aspect="Uniform"
+                                  WidthRequest="18"
+                                  HeightRequest="18"
+                                  VerticalOptions="Center" />
+                            <Entry Grid.Column="1"
+                                   x:Name="EmailEntry"
+                                   Placeholder="Email"
+                                   Keyboard="Email"
+                                   PlaceholderColor="#6B7280"
+                                   TextColor="#111827"
+                                   FontSize="14"
+                                   VerticalOptions="Center"
+                                   BackgroundColor="Transparent" />
+                        </Grid>
+                    </Border>
+
+                    <!-- CAMPO CONTRASEÑA CON OJO LINEAL -->
+                    <Border StrokeShape="RoundRectangle 12"
+                            Stroke="#E2E5E9"
+                            BackgroundColor="#F8F9FA"
+                            HeightRequest="48"
+                            Padding="12,0">
+                        <Grid ColumnDefinitions="24,*,28" ColumnSpacing="10" VerticalOptions="Center">
+                            <!-- Icono candado lineal -->
+                            <Path Grid.Column="0"
+                                  Data="M7,11 L17,11 C18.1,11 19,11.9 19,13 L19,19 C19,20.1 18.1,21 17,21 L7,21 C5.9,21 5,20.1 5,19 L5,13 C5,11.9 5.9,11 7,11 Z M8,11 L8,8 C8,5.79 9.79,4 12,4 C14.21,4 16,5.79 16,8 L16,11"
+                                  Stroke="#6B7280"
+                                  StrokeThickness="1.6"
+                                  StrokeLineCap="Round"
+                                  Aspect="Uniform"
+                                  WidthRequest="18"
+                                  HeightRequest="18"
+                                  VerticalOptions="Center" />
+                            <Entry Grid.Column="1"
+                                   x:Name="PasswordEntry"
+                                   Placeholder="Contraseña"
+                                   IsPassword="True"
+                                   PlaceholderColor="#6B7280"
+                                   TextColor="#111827"
+                                   FontSize="14"
+                                   VerticalOptions="Center"
+                                   BackgroundColor="Transparent" />
+                            <!-- Icono ojo lineal -->
+                            <Grid Grid.Column="2" WidthRequest="26" HeightRequest="26" VerticalOptions="Center">
+                                <Grid.GestureRecognizers>
+                                    <TapGestureRecognizer Tapped="OnTogglePasswordTapped" />
+                                </Grid.GestureRecognizers>
+                                <Path x:Name="EyeIconPath"
+                                      Data="M2,12 C4.5,7.5 8,5.5 12,5.5 C16,5.5 19.5,7.5 22,12 C19.5,16.5 16,18.5 12,18.5 C8,18.5 4.5,16.5 2,12 Z M12,15 C13.66,15 15,13.66 15,12 C15,10.34 13.66,9 12,9 C10.34,9 9,10.34 9,12 C9,13.66 10.34,15 12,15 Z"
+                                      Stroke="#6B7280"
+                                      StrokeThickness="1.6"
+                                      Aspect="Uniform"
+                                      WidthRequest="19"
+                                      HeightRequest="19"
+                                      HorizontalOptions="Center"
+                                      VerticalOptions="Center" />
+                                <BoxView x:Name="EyeSlashLine"
+                                         WidthRequest="20"
+                                         HeightRequest="1.6"
+                                         Color="#6B7280"
+                                         Rotation="35"
+                                         HorizontalOptions="Center"
+                                         VerticalOptions="Center" />
+                            </Grid>
+                        </Grid>
+                    </Border>
+
+                    <!-- CAMPO FECHA DE NACIMIENTO (SOLO EN REGISTRARSE) -->
+                    <Border x:Name="FechaNacContainer"
+                            IsVisible="False"
+                            StrokeShape="RoundRectangle 12"
+                            Stroke="#E2E5E9"
+                            BackgroundColor="#F8F9FA"
+                            HeightRequest="48"
+                            Padding="12,0">
+                        <Grid ColumnDefinitions="24,Auto,*" ColumnSpacing="8" VerticalOptions="Center">
+                            <!-- Icono calendario lineal -->
+                            <Path Grid.Column="0"
+                                  Data="M5,5 L19,5 C20.1,5 21,5.9 21,7 L21,19 C21,20.1 20.1,21 19,21 L5,21 C3.9,21 3,20.1 3,19 L3,7 C3,5.9 3.9,5 5,5 Z M3,10 L21,10 M8,3 L8,7 M16,3 L16,7"
+                                  Stroke="#6B7280"
+                                  StrokeThickness="1.6"
+                                  StrokeLineCap="Round"
+                                  Aspect="Uniform"
+                                  WidthRequest="18"
+                                  HeightRequest="18"
+                                  VerticalOptions="Center" />
+                            <Label Grid.Column="1"
+                                   Text="Fecha de nacimiento:"
+                                   FontSize="13.5"
+                                   VerticalOptions="Center"
+                                   TextColor="#6B7280" />
+                            <DatePicker Grid.Column="2"
+                                        x:Name="FechaNacPicker"
+                                        Date="2002-01-01"
+                                        TextColor="#111827"
+                                        FontSize="13.5"
+                                        VerticalOptions="Center"
+                                        BackgroundColor="Transparent" />
+                        </Grid>
+                    </Border>
+
+                    <!-- ENLACE OLVIDASTE CONTRASEÑA (SOLO LOGIN) -->
+                    <Label x:Name="ForgotPasswordLabel"
+                           Text="¿Has olvidado tu contraseña?"
+                           FontSize="12.5"
+                           TextColor="#7C1DF2"
+                           HorizontalOptions="End">
+                        <Label.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnForgotPasswordTapped" />
+                        </Label.GestureRecognizers>
+                    </Label>
+
+                    <!-- BOTÓN ENTRAR (SOLO LOGIN) -->
+                    <Button x:Name="LoginSubmitButton"
+                            Text="Entrar"
+                            BackgroundColor="#7E42D6"
+                            TextColor="White"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            CornerRadius="12"
+                            HeightRequest="48"
+                            Clicked="OnMainActionClicked" />
+
+                    <!-- BOTÓN HUELLA O FACE ID (SOLO LOGIN) -->
+                    <Border x:Name="BiometricButtonBorder"
+                            StrokeShape="RoundRectangle 12"
+                            Stroke="#7C1DF2"
+                            StrokeThickness="1.5"
+                            BackgroundColor="White"
+                            HeightRequest="44">
+                        <Border.GestureRecognizers>
+                            <TapGestureRecognizer Tapped="OnBiometricLoginTapped" />
+                        </Border.GestureRecognizers>
+                        <HorizontalStackLayout HorizontalOptions="Center" VerticalOptions="Center" Spacing="8">
+                            <!-- Icono huella lineal -->
+                            <Path Data="M12,3 C7.5,3 4,6.5 4,11 M20,11 C20,6.5 16.5,3 12,3 M7,11 C7,8.2 9.2,6 12,6 C14.8,6 17,8.2 17,11 M10,11 C10,9.9 10.9,9 12,9 C13.1,9 14,9.9 14,11 L14,17 M12,12 L12,20 M9,14 L9,19 M15,14 L15,18"
+                                  Stroke="#7C1DF2"
+                                  StrokeThickness="1.5"
+                                  StrokeLineCap="Round"
+                                  Aspect="Uniform"
+                                  WidthRequest="20"
+                                  HeightRequest="20"
+                                  VerticalOptions="Center" />
+                            <Label Text="Entrar con huella o Face ID"
+                                   FontSize="13.5"
+                                   FontAttributes="Bold"
+                                   TextColor="#7C1DF2"
+                                   VerticalOptions="Center" />
+                        </HorizontalStackLayout>
+                    </Border>
+
+                    <!-- SWITCH BIOMETRÍA (SOLO LOGIN) -->
+                    <HorizontalStackLayout x:Name="BiometricSwitchRow" Spacing="6" VerticalOptions="Center">
+                        <Switch x:Name="BiometricSwitch"
+                                IsToggled="True"
+                                OnColor="#7C1DF2"
+                                ThumbColor="White" />
+                        <Label Text="Activar acceso con huella o cara en este dispositivo"
+                               FontSize="11.5"
+                               TextColor="#4B5563"
+                               VerticalOptions="Center" />
+                    </HorizontalStackLayout>
+
+                    <!-- ETIQUETA TIPO DE USUARIO (SOLO REGISTRO) -->
+                    <Label x:Name="TipoUsuarioLabel"
+                           IsVisible="False"
+                           Text="Tipo de usuario"
+                           FontSize="13.5"
+                           FontAttributes="Bold"
+                           TextColor="#7C1DF2"
+                           Margin="0,2,0,0" />
+
+                    <!-- TARJETAS SOY ESTUDIANTE / SOY CASERO/A (SIEMPRE VISIBLES EN AMBAS PESTAÑAS) -->
+                    <Grid ColumnDefinitions="*,*" ColumnSpacing="12">
+                        <!-- Card Estudiante -->
+                        <Border Grid.Column="0"
+                                x:Name="CardEstudiante"
+                                StrokeShape="RoundRectangle 16"
+                                Stroke="#7C1DF2"
+                                StrokeThickness="1.5"
+                                BackgroundColor="#ECEFF6"
+                                Padding="8,12">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnSelectEstudianteTapped" />
+                            </Border.GestureRecognizers>
+                            <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                                <!-- Ilustración vectorial Estudiante -->
+                                <Grid WidthRequest="84" HeightRequest="84" HorizontalOptions="Center">
+                                    <!-- Mochila -->
+                                    <Ellipse Fill="#1F2937" WidthRequest="34" HeightRequest="44" Margin="-24,26,0,0" />
+                                    <!-- Sudadera verde -->
+                                    <Path Data="M 18,82 C 18,62 28,54 42,54 C 56,54 66,62 66,82 Z" Fill="#2E9E66" />
+                                    <!-- Cuello / Capucha -->
+                                    <Path Data="M 32,54 Q 42,64 52,54" Stroke="#237A4E" StrokeThickness="4" StrokeLineCap="Round" />
+                                    <!-- Cabeza y cabello -->
+                                    <Ellipse Fill="#F4B886" WidthRequest="26" HeightRequest="30" Margin="0,-24,0,0" />
+                                    <Path Data="M 29,24 C 28,12 52,10 55,22 C 56,26 53,28 52,25 C 48,18 34,19 31,26 Z" Fill="#1E293B" />
+                                    <!-- Libros amarillos/blancos -->
+                                    <Border BackgroundColor="#F59E0B" StrokeThickness="0" StrokeShape="RoundRectangle 3" WidthRequest="22" HeightRequest="26" Rotation="-8" Margin="14,38,0,0" />
+                                    <Border BackgroundColor="#FFFFFF" Stroke="#CBD5E1" StrokeThickness="1" StrokeShape="RoundRectangle 3" WidthRequest="20" HeightRequest="24" Rotation="-4" Margin="20,40,0,0" />
+                                </Grid>
+                                <Label Text="Soy estudiante"
+                                       FontSize="13.5"
+                                       FontAttributes="Bold"
+                                       TextColor="#142129"
+                                       HorizontalOptions="Center" />
+                            </VerticalStackLayout>
+                        </Border>
+
+                        <!-- Card Casero/a -->
+                        <Border Grid.Column="1"
+                                x:Name="CardCasero"
+                                StrokeShape="RoundRectangle 16"
+                                Stroke="Transparent"
+                                StrokeThickness="1.5"
+                                BackgroundColor="#ECEFF6"
+                                Padding="8,12">
+                            <Border.GestureRecognizers>
+                                <TapGestureRecognizer Tapped="OnSelectCaseroTapped" />
+                            </Border.GestureRecognizers>
+                            <VerticalStackLayout Spacing="8" HorizontalOptions="Center">
+                                <!-- Ilustración vectorial Casa + Árbol -->
+                                <Grid WidthRequest="84" HeightRequest="84" HorizontalOptions="Center">
+                                    <!-- Fachada casa -->
+                                    <Border BackgroundColor="#F3D5B5" StrokeThickness="0" StrokeShape="RoundRectangle 4" WidthRequest="50" HeightRequest="40" Margin="-10,32,0,0" />
+                                    <!-- Tejado naranja -->
+                                    <Path Data="M 8,40 L 37,16 L 66,40" Stroke="#DC4C2E" StrokeThickness="6" StrokeLineCap="Round" StrokeLineJoin="Round" />
+                                    <!-- Ventana buhardilla -->
+                                    <BoxView Color="#A47148" WidthRequest="7" HeightRequest="7" CornerRadius="1" Margin="-10,-12,0,0" />
+                                    <!-- Puerta marrón -->
+                                    <Border BackgroundColor="#9C5A25" StrokeThickness="0" StrokeShape="RoundRectangle 2" WidthRequest="13" HeightRequest="24" Margin="-26,48,0,0" />
+                                    <!-- Ventana azul -->
+                                    <Border BackgroundColor="#93C5FD" Stroke="#9C5A25" StrokeThickness="1.5" WidthRequest="13" HeightRequest="13" Margin="4,42,0,0" />
+                                    <!-- Árbol verde a la derecha -->
+                                    <Ellipse Fill="#2E7D32" WidthRequest="26" HeightRequest="30" Margin="46,32,0,0" />
+                                    <Ellipse Fill="#388E3C" WidthRequest="22" HeightRequest="24" Margin="48,46,0,0" />
+                                </Grid>
+                                <Label Text="Soy casero/a"
+                                       FontSize="13.5"
+                                       FontAttributes="Bold"
+                                       TextColor="#142129"
+                                       HorizontalOptions="Center" />
+                            </VerticalStackLayout>
+                        </Border>
+                    </Grid>
+
+                    <!-- BOTÓN CREAR CUENTA (SOLO REGISTRO, DEBAJO DE LAS TARJETAS) -->
+                    <Button x:Name="RegisterSubmitButton"
+                            IsVisible="False"
+                            Text="Crear cuenta"
+                            BackgroundColor="#7E42D6"
+                            TextColor="White"
+                            FontSize="16"
+                            FontAttributes="Bold"
+                            CornerRadius="12"
+                            HeightRequest="48"
+                            Margin="0,4,0,0"
+                            Clicked="OnMainActionClicked" />
+
+                    <!-- PIE DE TARJETA (SOLO LOGIN) -->
+                    <VerticalStackLayout x:Name="FooterLoginContainer" Spacing="10" Margin="0,4,0,0">
+                        <BoxView HeightRequest="1" Color="#E5E7EB" />
+                        <HorizontalStackLayout HorizontalOptions="Center" Spacing="4">
+                            <Label Text="¿No tienes cuenta?" FontSize="13" TextColor="#6B7280" />
+                            <Label Text="Regístrate" FontSize="13" FontAttributes="Bold" TextColor="#7C1DF2">
+                                <Label.GestureRecognizers>
+                                    <TapGestureRecognizer Tapped="OnTabRegistroTapped" />
+                                </Label.GestureRecognizers>
+                            </Label>
+                        </HorizontalStackLayout>
+                    </VerticalStackLayout>
+
+                </VerticalStackLayout>
+            </Border>
+
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="utf-8" ?>
+<ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
+             xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
+             x:Class="MismaCasaApp.Views.RegistroPage"
+             Title="Crear cuenta"
+             BackgroundColor="#F3F4F6">
+
+    <ScrollView>
+        <VerticalStackLayout VerticalOptions="Center"
+                             HorizontalOptions="Center"
+                             WidthRequest="380"
+                             Padding="24"
+                             Spacing="16">
+
+            <Border StrokeShape="RoundRectangle 16"
+                    StrokeThickness="0"
+                    BackgroundColor="White"
+                    Padding="24">
+                <VerticalStackLayout Spacing="14">
+                    <Label Text="Nueva cuenta"
+                           FontSize="22"
+                           FontAttributes="Bold"
+                           TextColor="#111827" />
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="Nombre completo" FontSize="13" TextColor="#374151" />
+                        <Border StrokeShape="RoundRectangle 10" Stroke="#D1D5DB" Padding="10,2">
+                            <Entry x:Name="NombreEntry" Placeholder="Tu nombre" TextColor="#111827" />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="Correo electrónico" FontSize="13" TextColor="#374151" />
+                        <Border StrokeShape="RoundRectangle 10" Stroke="#D1D5DB" Padding="10,2">
+                            <Entry x:Name="EmailEntry" Placeholder="ejemplo@correo.com" Keyboard="Email" TextColor="#111827" />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="Contraseña (mín. 8 caracteres)" FontSize="13" TextColor="#374151" />
+                        <Border StrokeShape="RoundRectangle 10" Stroke="#D1D5DB" Padding="10,2">
+                            <Entry x:Name="PasswordEntry" Placeholder="••••••••" IsPassword="True" TextColor="#111827" />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="Fecha de nacimiento" FontSize="13" TextColor="#374151" />
+                        <Border StrokeShape="RoundRectangle 10" Stroke="#D1D5DB" Padding="10,2">
+                            <DatePicker x:Name="FechaNacPicker" Date="2002-01-01" TextColor="#111827" />
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <VerticalStackLayout Spacing="4">
+                        <Label Text="¿Qué perfil eres?" FontSize="13" TextColor="#374151" />
+                        <Border StrokeShape="RoundRectangle 10" Stroke="#D1D5DB" Padding="10,2">
+                            <Picker x:Name="RolPicker" TextColor="#111827">
+                                <Picker.ItemsSource>
+                                    <x:Array Type="{x:Type x:String}">
+                                        <x:String>ESTUDIANTE</x:String>
+                                        <x:String>CASERO</x:String>
+                                    </x:Array>
+                                </Picker.ItemsSource>
+                            </Picker>
+                        </Border>
+                    </VerticalStackLayout>
+
+                    <ActivityIndicator x:Name="LoadingIndicator" IsRunning="False" IsVisible="False" Color="#2563EB" />
+
+                    <Button x:Name="RegistrarButton"
+                            Text="Crear cuenta"
+                            BackgroundColor="#2563EB"
+                            TextColor="White"
+                            FontAttributes="Bold"
+                            CornerRadius="10"
+                            HeightRequest="48"
+                            Clicked="OnRegistrarClicked" />
+                </VerticalStackLayout>
+            </Border>
+        </VerticalStackLayout>
+    </ScrollView>
+</ContentPage>

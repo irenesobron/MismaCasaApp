@@ -1,0 +1,213 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\MismaCasaApp\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\views\\homepage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\views\\loginpage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\mauiprogram.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\views\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\views\\homepage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\platforms\\android\\androidmanifest.xml||{FA3CD31E-987B-443A-9B81-186104E8DAC1}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\app.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\views\\loginpage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\views\\registropage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\views\\registropage.xaml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\app.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\views\\registropage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\views\\registropage.xaml||{F11ACC28-31D1-4C80-A34B-F4E09D3D753C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\services\\apiservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|c:\\users\\user\\desktop\\mismacasaapp\\mismacasaapp\\models\\authmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{B260E0FA-3538-E071-0DAE-2967E1BDA92D}|MismaCasaApp\\MismaCasaApp.csproj|solutionrelative:mismacasaapp\\models\\authmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 1,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedHeight": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomePage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\HomePage.xaml",
+              "RelativeDocumentMoniker": "MismaCasaApp\\Views\\HomePage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\HomePage.xaml",
+              "RelativeToolTip": "MismaCasaApp\\Views\\HomePage.xaml",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAAFwAAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T11:41:13.214Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "LoginPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\LoginPage.xaml.cs",
+              "RelativeDocumentMoniker": "MismaCasaApp\\Views\\LoginPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\LoginPage.xaml.cs",
+              "RelativeToolTip": "MismaCasaApp\\Views\\LoginPage.xaml.cs",
+              "ViewState": "AgIAAFUAAAAAAAAAAAAAwIUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:37:37.469Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "HomePage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\HomePage.xaml.cs",
+              "RelativeDocumentMoniker": "MismaCasaApp\\Views\\HomePage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\HomePage.xaml.cs",
+              "RelativeToolTip": "MismaCasaApp\\Views\\HomePage.xaml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:41:28.553Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MauiProgram.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\MauiProgram.cs",
+              "RelativeDocumentMoniker": "MismaCasaApp\\MauiProgram.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\MauiProgram.cs",
+              "RelativeToolTip": "MismaCasaApp\\MauiProgram.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAywAsAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T11:00:54.679Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "AndroidManifest.xml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeDocumentMoniker": "MismaCasaApp\\Platforms\\Android\\AndroidManifest.xml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Platforms\\Android\\AndroidManifest.xml",
+              "RelativeToolTip": "MismaCasaApp\\Platforms\\Android\\AndroidManifest.xml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAkAAAALAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003576|",
+              "WhenOpened": "2026-12-04T11:23:57.562Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "App.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\App.xaml.cs",
+              "RelativeDocumentMoniker": "MismaCasaApp\\App.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\App.xaml.cs",
+              "RelativeToolTip": "MismaCasaApp\\App.xaml.cs",
+              "ViewState": "AgIAAAsAAAAAAAAAAAA/wBAAAAAnAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:39:24.569Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "LoginPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\LoginPage.xaml",
+              "RelativeDocumentMoniker": "MismaCasaApp\\Views\\LoginPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\LoginPage.xaml",
+              "RelativeToolTip": "MismaCasaApp\\Views\\LoginPage.xaml",
+              "ViewState": "AgIAAIUBAAAAAAAAAAAAwKMBAAAOAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T10:37:34.784Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "RegistroPage.xaml.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\RegistroPage.xaml.cs",
+              "RelativeDocumentMoniker": "MismaCasaApp\\Views\\RegistroPage.xaml.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\RegistroPage.xaml.cs",
+              "RelativeToolTip": "MismaCasaApp\\Views\\RegistroPage.xaml.cs",
+              "ViewState": "AgIAAA4AAAAAAAAAAAAUwB4AAAAQAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:39:01.269Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "App.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\App.xaml",
+              "RelativeDocumentMoniker": "MismaCasaApp\\App.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\App.xaml",
+              "RelativeToolTip": "MismaCasaApp\\App.xaml",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAuwA4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T10:39:09.74Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "RegistroPage.xaml",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\RegistroPage.xaml",
+              "RelativeDocumentMoniker": "MismaCasaApp\\Views\\RegistroPage.xaml",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Views\\RegistroPage.xaml",
+              "RelativeToolTip": "MismaCasaApp\\Views\\RegistroPage.xaml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAC4AAAAlAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003549|",
+              "WhenOpened": "2026-12-04T10:38:38.229Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "ApiService.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Services\\ApiService.cs",
+              "RelativeDocumentMoniker": "MismaCasaApp\\Services\\ApiService.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Services\\ApiService.cs",
+              "RelativeToolTip": "MismaCasaApp\\Services\\ApiService.cs",
+              "ViewState": "AgIAADAAAAAAAAAAAAAcwDYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:36:46.528Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "AuthModel.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Models\\AuthModel.cs",
+              "RelativeDocumentMoniker": "MismaCasaApp\\Models\\AuthModel.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\MismaCasaApp\\MismaCasaApp\\Models\\AuthModel.cs",
+              "RelativeToolTip": "MismaCasaApp\\Models\\AuthModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABcAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-12-04T10:36:09.216Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
